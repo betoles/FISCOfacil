@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="emerald">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Usuario & Glosario Fiscal | FISCO Fácil Mx</title>
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png">
+    <style>
+        :root, [data-theme="emerald"] {
+            --bg-gradient: radial-gradient(circle at 20% 15%, #062b1d 0%, #03130d 55%, #010805 100%);
+            --accent: #10B981;
+            --accent-bright: #34D399;
+            --accent-glow: rgba(16, 185, 129, 0.45);
+            --glass-bg: rgba(6, 38, 26, 0.72);
+            --glass-card: rgba(8, 48, 33, 0.60);
+            --glass-card-hover: rgba(10, 58, 40, 0.75);
+            --glass-border: rgba(52, 211, 153, 0.35);
+            --glass-highlight: rgba(255, 255, 255, 0.45);
+            --pill-bg: rgba(10, 52, 36, 0.78);
+            --text-main: #FFFFFF;
+            --text-sub: #A7F3D0;
+            --text-muted: #6EE7B7;
+            --primary-btn-bg: linear-gradient(180deg, #34D399 0%, #10B981 55%, #059669 100%);
+            --orb1-color: rgba(16, 185, 129, 0.35);
+            --orb2-color: rgba(5, 150, 105, 0.25);
+            --tag-bg: rgba(16, 185, 129, 0.2);
+            --tag-border: rgba(52, 211, 153, 0.5);
+            --tag-color: var(--accent-bright);
+            --card-bg: var(--glass-card);
+            --card-hover: var(--glass-card-hover);
+            --border-glass: var(--glass-border);
+            --accent-gradient: var(--primary-btn-bg);
+            --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --transition-smooth: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            --theme-name: "Obsidian Emerald";
+        }
+
+        [data-theme="rose"] {
+            --bg-gradient: radial-gradient(circle at 20% 15%, #3b0923 0%, #1d0311 55%, #0c0107 100%);
+            --accent: #F43F5E;
+            --accent-bright: #FB7185;
+            --accent-glow: rgba(244, 63, 94, 0.5);
+            --glass-bg: rgba(58, 12, 36, 0.72);
+            --glass-card: rgba(74, 15, 46, 0.60);
+            --glass-card-hover: rgba(90, 18, 56, 0.75);
+            --glass-border: rgba(251, 113, 133, 0.38);
+            --glass-highlight: rgba(255, 255, 255, 0.45);
+            --pill-bg: rgba(70, 15, 44, 0.78);
+            --text-main: #FFFFFF;
+            --text-sub: #FECDD3;
+            --text-muted: #FDA4AF;
+            --primary-btn-bg: linear-gradient(180deg, #FB7185 0%, #E11D48 55%, #BE123C 100%);
+            --orb1-color: rgba(244, 63, 94, 0.35);
+            --orb2-color: rgba(251, 113, 133, 0.25);
+            --tag-bg: rgba(244, 63, 94, 0.2);
+            --tag-border: rgba(251, 113, 133, 0.5);
+            --tag-color: var(--accent-bright);
+            --card-bg: var(--glass-card);
+            --card-hover: var(--glass-card-hover);
+            --border-glass: var(--glass-border);
+            --accent-gradient: var(--primary-btn-bg);
+            --theme-name: "Velvet Rose";
+        }
+
+        [data-theme="violet"] {
+            --bg-gradient: radial-gradient(circle at 20% 15%, #250b44 0%, #110423 55%, #06010d 100%);
+            --accent: #A855F7;
+            --accent-bright: #C084FC;
+            --accent-glow: rgba(168, 85, 247, 0.48);
+            --glass-bg: rgba(43, 15, 75, 0.72);
+            --glass-card: rgba(56, 19, 98, 0.60);
+            --glass-card-hover: rgba(70, 24, 120, 0.75);
+            --glass-border: rgba(192, 132, 252, 0.36);
+            --glass-highlight: rgba(255, 255, 255, 0.45);
+            --pill-bg: rgba(52, 18, 92, 0.78);
+            --text-main: #FFFFFF;
+            --text-sub: #E9D5FF;
+            --text-muted: #D8B4FE;
+            --primary-btn-bg: linear-gradient(180deg, #C084FC 0%, #9333EA 55%, #7E22CE 100%);
+            --orb1-color: rgba(168, 85, 247, 0.35);
+            --orb2-color: rgba(147, 51, 234, 0.25);
+            --tag-bg: rgba(168, 85, 247, 0.2);
+            --tag-border: rgba(192, 132, 252, 0.5);
+            --tag-color: var(--accent-bright);
+            --card-bg: var(--glass-card);
+            --card-hover: var(--glass-card-hover);
+            --border-glass: var(--glass-border);
+            --accent-gradient: var(--primary-btn-bg);
+            --theme-name: "Cyber Violet";
+        }
+
+        [data-theme="sapphire"] {
+            --bg-gradient: radial-gradient(circle at 20% 15%, #0B2545 0%, #051329 55%, #020813 100%);
+            --accent: #38BDF8;
+            --accent-bright: #7DD3FC;
+            --accent-glow: rgba(56, 189, 248, 0.45);
+            --glass-bg: rgba(13, 38, 71, 0.72);
+            --glass-card: rgba(17, 49, 92, 0.60);
+            --glass-card-hover: rgba(22, 62, 116, 0.75);
+            --glass-border: rgba(125, 211, 252, 0.35);
+            --glass-highlight: rgba(255, 255, 255, 0.45);
+            --pill-bg: rgba(17, 49, 92, 0.78);
+            --text-main: #FFFFFF;
+            --text-sub: #BAE6FD;
+            --text-muted: #7DD3FC;
+            --primary-btn-bg: linear-gradient(180deg, #38BDF8 0%, #0284C7 55%, #0369A1 100%);
+            --orb1-color: rgba(56, 189, 248, 0.35);
+            --orb2-color: rgba(2, 132, 199, 0.25);
+            --tag-bg: rgba(56, 189, 248, 0.2);
+            --tag-border: rgba(125, 211, 252, 0.5);
+            --tag-color: var(--accent-bright);
+            --card-bg: var(--glass-card);
+            --card-hover: var(--glass-card-hover);
+            --border-glass: var(--glass-border);
+            --accent-gradient: var(--primary-btn-bg);
+            --theme-name: "Midnight Sapphire";
+        }
+
+        /* Ambient 3D Glowing Floating Orbs */
+        .ambient-orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(95px);
+            -webkit-filter: blur(95px);
+            pointer-events: none;
+            z-index: 0;
+            animation: floatOrb 20s infinite ease-in-out alternate;
+            transition: background 0.6s ease;
+            will-change: transform;
+        }
+        .orb-1 { width: 480px; height: 480px; background: var(--orb1-color); top: -100px; left: -80px; }
+        .orb-2 { width: 520px; height: 520px; background: var(--orb2-color); bottom: -120px; right: -100px; animation-delay: -8s; }
+        @keyframes floatOrb {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(50px, 40px) scale(1.15); }
+            100% { transform: translate(-40px, 50px) scale(0.95); }
+        }
+
+        .btn-theme-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
+            background: var(--glass-card);
+            border: 1px solid var(--glass-border);
+            border-top: 1.5px solid var(--glass-highlight);
+            color: #FFFFFF;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            flex-shrink: 0;
+        }
+        .btn-theme-icon:hover {
+            transform: translateY(-2px) scale(1.05);
+            border-color: var(--accent-bright);
+            box-shadow: 0 6px 24px var(--accent-glow), inset 0 1px 1px rgba(255, 255, 255, 0.5);
+            color: var(--accent-bright);
+        }
+        .btn-theme-icon:active {
+            transform: scale(0.95);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: var(--font-main); }
+
+        html, body {
+            min-height: 100vh;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+            padding: 30px 20px 60px;
+            transition: background 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .svg-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            vertical-align: middle;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; }
+
+        p, .tool-intro-item span, .glossary-card p, .term-desc, li {
+            text-align: justify;
+            text-justify: inter-word;
+            line-height: 1.6;
+            hyphens: auto;
+            -webkit-hyphens: auto;
+        }
+
+        /* HEADER */
+        .glass-header {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.02) 40%, rgba(0, 0, 0, 0.22) 100%), var(--card-bg);
+            backdrop-filter: blur(28px) saturate(190%);
+            -webkit-backdrop-filter: blur(28px) saturate(190%);
+            border: 1px solid var(--border-glass);
+            border-top: 2px solid rgba(255, 255, 255, 0.75);
+            border-left: 1.4px solid rgba(255, 255, 255, 0.45);
+            border-bottom: 1.2px solid rgba(0, 0, 0, 0.45);
+            border-radius: 24px;
+            padding: 26px 32px;
+            margin-bottom: 25px;
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55),
+                        inset 0 1.5px 2px rgba(255, 255, 255, 0.65),
+                        inset 0 -2px 3px rgba(0, 0, 0, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .brand-area { display: flex; align-items: center; gap: 14px; }
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px var(--accent-glow);
+            color: #ffffff;
+        }
+        .logo-icon svg { width: 24px; height: 24px; }
+        .brand-text h1 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .brand-text p { font-size: 0.82rem; color: var(--text-muted); }
+
+        .btn-glass {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 50%, rgba(0, 0, 0, 0.20) 100%), var(--card-bg);
+            border: 1px solid var(--border-glass);
+            border-top: 1.8px solid rgba(255, 255, 255, 0.75);
+            border-left: 1.2px solid rgba(255, 255, 255, 0.45);
+            border-bottom: 1.2px solid rgba(0, 0, 0, 0.40);
+            border-radius: 14px;
+            color: #ffffff;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            backdrop-filter: blur(24px) saturate(190%);
+            -webkit-backdrop-filter: blur(24px) saturate(190%);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.40),
+                        inset 0 1.5px 2px rgba(255, 255, 255, 0.65),
+                        inset 0 -2px 2px rgba(0, 0, 0, 0.40);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .btn-glass:hover {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.08) 50%, rgba(0, 0, 0, 0.25) 100%), var(--card-hover);
+            border-color: var(--accent-bright);
+            border-top-color: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px var(--accent-glow),
+                        inset 0 2px 2.5px rgba(255, 255, 255, 0.85);
+        }
+
+        .header-top-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .glass-header {
+                padding: 14px 18px 12px;
+                flex-direction: column;
+                gap: 12px;
+                width: 100%;
+            }
+            .header-top-row {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+            }
+            .brand-area {
+                gap: 10px;
+            }
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+                border-radius: 12px;
+            }
+            .logo-icon svg {
+                width: 22px;
+                height: 22px;
+            }
+            .brand-text h1 {
+                font-size: 1.30rem;
+                letter-spacing: -0.5px;
+            }
+            .brand-text p {
+                font-size: 0.68rem;
+                display: block;
+            }
+            .header-actions {
+                width: 100%;
+            }
+            .header-actions .btn-glass {
+                width: 100%;
+                min-height: 48px;
+                padding: 12px 14px;
+                font-size: 0.88rem;
+                font-weight: 800;
+                border-radius: 14px;
+                justify-content: center;
+            }
+        }
+
+        /* FEATURE SUMMARY GRID AT TOP */
+        .feature-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 16px;
+            margin-bottom: 25px;
+        }
+
+        .feature-summary-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-glass);
+            border-radius: 18px;
+            padding: 20px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .feature-summary-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+            background: var(--card-hover);
+        }
+
+        .feature-summary-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .feature-num-badge {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: var(--tag-bg);
+            color: var(--tag-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.82rem;
+            font-family: var(--font-mono);
+        }
+
+        .feature-summary-card h4 {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .feature-summary-card p {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* NAVIGATION TABS */
+        .tabs-nav {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 10px;
+            background: var(--card-bg);
+            backdrop-filter: blur(28px) saturate(190%);
+            -webkit-backdrop-filter: blur(28px) saturate(190%);
+            border: 1px solid var(--border-glass);
+            border-top: 1.5px solid rgba(255, 255, 255, 0.4);
+            border-radius: 18px;
+            padding: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+        }
+
+        .tab-btn {
+            width: 100%;
+            padding: 13px 18px;
+            border-radius: 13px;
+            background: transparent;
+            border: 1px solid transparent;
+            color: var(--text-muted);
+            font-size: 0.90rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: var(--transition-smooth);
+            text-align: center;
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        .tab-btn:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .tab-btn.active {
+            background: var(--accent-gradient);
+            color: #ffffff;
+            font-weight: 800;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-top: 1.5px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 0 20px var(--accent-glow), 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        /* SEARCH BAR */
+        .search-bar {
+            width: 100%;
+            margin-bottom: 25px;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar input {
+            width: 100%;
+            height: 54px;
+            padding: 0 24px 0 52px;
+            background: var(--card-bg);
+            backdrop-filter: blur(28px) saturate(190%);
+            -webkit-backdrop-filter: blur(28px) saturate(190%);
+            border: 1px solid var(--border-glass);
+            border-top: 1.5px solid rgba(255, 255, 255, 0.35);
+            border-radius: 16px;
+            color: #ffffff;
+            font-size: 0.94rem;
+            font-family: var(--font-sans);
+            outline: none;
+            box-sizing: border-box;
+            transition: var(--transition-smooth);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .search-bar input::placeholder {
+            color: var(--text-muted);
+            opacity: 0.85;
+            font-size: 0.88rem;
+        }
+
+        .search-bar input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 24px var(--accent-glow), inset 0 0 10px rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--accent);
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* CONTENT SECTIONS */
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        .panel-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.02) 40%, rgba(0, 0, 0, 0.22) 100%), var(--card-bg);
+            backdrop-filter: blur(28px) saturate(190%);
+            -webkit-backdrop-filter: blur(28px) saturate(190%);
+            border: 1px solid var(--border-glass);
+            border-top: 2px solid rgba(255, 255, 255, 0.75);
+            border-left: 1.4px solid rgba(255, 255, 255, 0.45);
+            border-right: 1px solid rgba(255, 255, 255, 0.15);
+            border-bottom: 1.2px solid rgba(0, 0, 0, 0.45);
+            border-radius: 26px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.60),
+                        0 8px 24px rgba(0, 0, 0, 0.35),
+                        inset 0 1.8px 2px 0 rgba(255, 255, 255, 0.65),
+                        inset 0 -2.5px 3px 0 rgba(0, 0, 0, 0.50),
+                        inset 1.2px 0 2px 0 rgba(255, 255, 255, 0.30);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 12px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 20px 0 10px;
+        }
+
+        p {
+            font-size: 0.94rem;
+            color: #d1d5db;
+            margin-bottom: 14px;
+        }
+
+        /* TOOL EXPLANATION BANNER */
+        .tool-intro-banner {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(6, 182, 212, 0.06));
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .tool-intro-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .tool-intro-item {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border-glass);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .tool-intro-item strong {
+            display: block;
+            font-size: 0.84rem;
+            color: #a7f3d0;
+            margin-bottom: 4px;
+        }
+
+        .tool-intro-item span {
+            font-size: 0.8rem;
+            color: #d1d5db;
+            line-height: 1.4;
+        }
+
+        /* GLOSSARY ACCORDION / CARDS */
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        .glossary-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 40%, rgba(0, 0, 0, 0.20) 100%);
+            border: 1px solid var(--border-glass);
+            border-top: 1.6px solid rgba(255, 255, 255, 0.55);
+            border-left: 1.2px solid rgba(255, 255, 255, 0.35);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35),
+                        inset 0 1.2px 1.5px rgba(255, 255, 255, 0.45),
+                        inset 0 -1.5px 2px rgba(0, 0, 0, 0.35);
+            transition: var(--transition-smooth);
+        }
+
+        .glossary-card:hover {
+            border-color: var(--accent-bright);
+            border-top-color: #FFFFFF;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 40%, rgba(0, 0, 0, 0.22) 100%);
+            box-shadow: 0 12px 30px var(--accent-glow),
+                        inset 0 1.5px 2px rgba(255, 255, 255, 0.65);
+            transform: translateY(-2px);
+        }
+
+        .term-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .term-name {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #a7f3d0;
+        }
+
+        .term-badge {
+            font-size: 0.72rem;
+            padding: 3px 8px;
+            background: var(--tag-bg);
+            color: var(--tag-color);
+            border-radius: 12px;
+            font-weight: 700;
+            font-family: var(--font-mono);
+        }
+
+        .term-plain {
+            font-size: 0.9rem;
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .term-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* SAT BOX TRANSLATOR */
+        .sat-field-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-glass);
+            border-left: 4px solid var(--accent);
+            border-radius: 0 16px 16px 0;
+            padding: 20px;
+            margin-bottom: 18px;
+        }
+
+        .sat-field-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-weight: 700;
+            color: #ffffff;
+            font-size: 0.98rem;
+        }
+
+        .sat-field-tag {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            background: rgba(16, 185, 129, 0.2);
+            color: #34d399;
+            padding: 2px 8px;
+            border-radius: 8px;
+        }
+
+        /* CALCULATOR WIDGET */
+        .rfc-calc-box {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(6, 182, 212, 0.08));
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 20px;
+            padding: 26px;
+            margin-top: 20px;
+        }
+
+        .rfc-input-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 14px;
+            flex-wrap: wrap;
+        }
+
+        .rfc-input-row input {
+            flex: 1;
+            min-width: 220px;
+            padding: 12px 18px;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--border-glass);
+            border-radius: 12px;
+            color: #ffffff;
+            font-size: 1rem;
+            font-family: var(--font-mono);
+            text-transform: uppercase;
+            outline: none;
+        }
+
+        .rfc-input-row input:focus {
+            border-color: var(--accent);
+        }
+
+        .rfc-result {
+            margin-top: 16px;
+            padding: 16px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            border: 1px solid var(--border-glass);
+            display: none;
+        }
+
+        .pulse-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            background: var(--tag-bg);
+            border: 1px solid var(--accent);
+            border-radius: 20px;
+            font-size: 0.78rem;
+            color: var(--tag-color);
+            font-family: var(--font-mono);
+            font-weight: 700;
+        }
+
+        /* WARNING BOX */
+        .alert-box {
+            background: rgba(239, 68, 68, 0.08);
+            border-left: 4px solid #ef4444;
+            border-radius: 0 14px 14px 0;
+            padding: 16px 20px;
+            margin: 18px 0;
+            font-size: 0.9rem;
+            color: #fecaca;
+        }
+
+        .alert-box strong { color: #ffffff; }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        th {
+            background: rgba(255, 255, 255, 0.04);
+            color: #a7f3d0;
+            font-weight: 700;
+        }
+
+        td { color: #e5e7eb; }
+
+        /* RESPONSIVE MOBILE FIXES (IPHONE & ANDROID) */
+        @media (max-width: 768px) {
+            html, body {
+                padding: 16px 12px 40px;
+                overflow-x: hidden;
+            }
+
+            .container {
+                width: 100%;
+                max-width: 100%;
+                padding: 0;
+            }
+
+            .panel-card {
+                padding: 20px 14px;
+                border-radius: 20px;
+                margin-bottom: 18px;
+                box-sizing: border-box;
+                width: 100%;
+                max-width: 100%;
+                overflow: hidden;
+            }
+
+            .feature-summary-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+                margin-bottom: 18px;
+            }
+
+            .feature-summary-card {
+                padding: 16px;
+            }
+
+            .tabs-nav {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+                padding: 6px;
+                margin-bottom: 18px;
+            }
+
+            .tab-btn {
+                font-size: 0.80rem;
+                padding: 10px 8px;
+                gap: 6px;
+                white-space: normal;
+                line-height: 1.25;
+            }
+
+            .tab-btn svg {
+                width: 14px;
+                height: 14px;
+            }
+
+            .glossary-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .glossary-card {
+                padding: 18px 14px;
+            }
+
+            .tool-intro-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .tool-intro-banner {
+                padding: 16px 14px;
+            }
+
+            h2 {
+                font-size: 1.15rem;
+                line-height: 1.35;
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+
+            .sat-field-title {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+
+            .sat-field-box {
+                padding: 16px 14px;
+            }
+
+            .rfc-calc-box {
+                padding: 18px 14px;
+            }
+
+            .rfc-input-row {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .rfc-input-row input {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .rfc-input-row .btn-glass {
+                width: 100%;
+                justify-content: center;
+                min-height: 46px;
+            }
+
+            .search-bar input {
+                height: 48px;
+                padding: 0 16px 0 46px;
+                font-size: 0.85rem;
+            }
+
+            .search-icon {
+                left: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- AMBIENT 3D GLOWING ORBS -->
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+
+    <div class="container">
+        
+        <!-- HEADER -->
+        <header class="glass-header">
+            <!-- ROW 1: BRAND AREA + THEME TOGGLE -->
+            <div class="header-top-row">
+                <div class="brand-area">
+                    <div class="logo-icon">
+                        <svg class="svg-icon" viewBox="0 0 24 24">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <div class="brand-text">
+                        <h1>FISCO Fácil Mx</h1>
+                        <p>Centro de Ayuda, Guía y Glosario para No Contadores</p>
+                    </div>
+                </div>
+
+                <!-- THEME TOGGLE BUTTON -->
+                <button class="btn-theme-icon" onclick="cycleTheme()" title="Cambiar color del tema" aria-label="Cambiar tema">
+                    <svg class="svg-icon" width="20" height="20" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- ROW 2: ACTION BUTTON -->
+            <div class="header-actions">
+                <a href="index.html" class="btn-glass">
+                    <svg class="svg-icon" width="18" height="18" viewBox="0 0 24 24">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Volver al Centro Legal
+                </a>
+            </div>
+        </header>
+
+        <!-- AVISO EXPRESO DE INDEPENDENCIA GUBERNAMENTAL -->
+        <div class="alert-box" role="note" aria-label="Aviso de no afiliación gubernamental" style="margin-bottom: 22px; border-left-color: #f59e0b; background: rgba(245, 158, 11, 0.10); color: #fef3c7;">
+            <strong>AVISO DE INDEPENDENCIA Y NO AFILIACIÓN GUBERNAMENTAL:</strong>
+            FISCO Fácil Mx es una herramienta privada e independiente de cálculo fiscal auxiliar. <strong>NO representa, NO pertenece ni está afiliada al Servicio de Administración Tributaria (SAT), a la Secretaría de Hacienda y Crédito Público (SHCP) ni a ninguna entidad del Gobierno de México.</strong> Consulta siempre la información oficial en <a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a> y la legislación vigente publicada por la Cámara de Diputados (<a href="https://www.diputados.gob.mx/LeyesBiblio/index.htm" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">diputados.gob.mx</a>) y el DOF (<a href="https://dof.gob.mx/" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">dof.gob.mx</a>).
+        </div>
+
+        <!-- TOP SUMMARY OF TOOLS 2 TO 4 -->
+        <div class="feature-summary-grid">
+            <div class="feature-summary-card" onclick="switchTab('tab-casillas')">
+                <div class="feature-summary-header">
+                    <div class="feature-num-badge">2</div>
+                    <h4>Guía de Referencia de Renglones (Art. 106 LISR)</h4>
+                </div>
+                <p>Compara los conceptos auxiliares calculados en FISCO Fácil Mx frente a la estructura de la LISR para verificar tus cifras con mayor claridad.</p>
+            </div>
+
+            <div class="feature-summary-card" onclick="switchTab('tab-pasos')">
+                <div class="feature-summary-header">
+                    <div class="feature-num-badge">3</div>
+                    <h4>Flujo Mensual en 4 Minutos</h4>
+                </div>
+                <p>Guía secuencial para profesionistas y PYMEs: desde cargar tus XML hasta validar tus cifras directamente en el portal del SAT.</p>
+            </div>
+
+            <div class="feature-summary-card" onclick="switchTab('tab-tips')">
+                <div class="feature-summary-header">
+                    <div class="feature-num-badge">4</div>
+                    <h4>Anti-Multas & Días Extra RFC</h4>
+                </div>
+                <p>Reglas de deducibilidad estricta y calculadora de días de prórroga legal según el sexto dígito de tu RFC.</p>
+            </div>
+        </div>
+
+        <!-- NAVIGATION TABS -->
+        <div class="tabs-nav">
+            <button class="tab-btn active" onclick="switchTab('tab-glosario')">
+                <svg class="svg-icon" width="16" height="16" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                1. Glosario para Contribuyentes
+            </button>
+            <button class="tab-btn" onclick="switchTab('tab-casillas')">
+                <svg class="svg-icon" width="16" height="16" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                2. Referencia de Renglones
+            </button>
+            <button class="tab-btn" onclick="switchTab('tab-pasos')">
+                <svg class="svg-icon" width="16" height="16" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                3. Paso a Paso Declaración
+            </button>
+            <button class="tab-btn" onclick="switchTab('tab-tips')">
+                <svg class="svg-icon" width="16" height="16" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                4. Tips Anti-Multas & Fechas
+            </button>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-bar">
+            <svg class="svg-icon search-icon" width="20" height="20" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="text" id="helpSearch" placeholder="Escribe tu duda: '¿Qué es Base Gravable?', 'Retención 10%', '¿Cuándo vence mi declaración?', 'Casilla 1'...">
+        </div>
+
+        <!-- TAB 1: GLOSARIO PARA NO CONTADORES -->
+        <div class="tab-content active" id="tab-glosario">
+            <div class="panel-card">
+                <h2>
+                    <svg class="svg-icon" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    1. Glosario Fiscal Explicado con Manzanas (Cero Tecnicismos)
+                </h2>
+                <p>La contabilidad no tiene por qué ser un laberinto. Aquí tienes los términos clave explicados de manera directa:</p>
+
+                <div class="glossary-grid">
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">Base Gravable</span>
+                            <span class="term-badge">Art. 106 LISR</span>
+                        </div>
+                        <div class="term-plain">"Tu ganancia real sobre la que sí te cobran impuesto."</div>
+                        <div class="term-desc">Es la resta de todo lo que cobraste menos todos los gastos indispensables que pagaste. Si cobraste $50,000 y gastaste $20,000, tu base gravable son $30,000. El SAT solo te cobra impuesto sobre esos $30,000.</div>
+                    </div>
+
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">Pago Provisional</span>
+                            <span class="term-badge">Mensual</span>
+                        </div>
+                        <div class="term-plain">"Un abono chiquito al SAT cada mes."</div>
+                        <div class="term-desc">El ISR es un impuesto de todo el año. Como el SAT no quiere esperar 12 meses a que le pagues todo de golpe, te pide 'abonos mensuales' llamados pagos provisionales. En tu declaración anual, todos estos abonos se te descuentan.</div>
+                    </div>
+
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">Retención 10% ISR</span>
+                            <span class="term-badge">Honorarios a PM</span>
+                        </div>
+                        <div class="term-plain">"El moche legal que una empresa te retiene."</div>
+                        <div class="term-desc">Si eres abogado, arquitecto, médico o consultor y le cobras $10,000 a una empresa (Persona Moral), la empresa por ley te quita $1,000 (10%) y se los da al SAT a tu nombre. <strong>Ese dinero no lo pierdes:</strong> FISCO Fácil Mx lo descuenta de lo que tengas que pagar ese mes.</div>
+                    </div>
+
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">IVA Trasladado vs Acreditable</span>
+                            <span class="term-badge">LIVA</span>
+                        </div>
+                        <div class="term-plain">"El IVA que cobraste menos el IVA que pagaste."</div>
+                        <div class="term-desc">El IVA no es tu dinero, tú solo eres el recaudador del SAT. Si cobraste $8,000 de IVA al cliente pero pagaste $5,000 de IVA comprando insumos o pagando luz, solo le entregas al SAT la diferencia ($3,000).</div>
+                    </div>
+
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">Depreciación de Activos</span>
+                            <span class="term-badge">Art. 31-38 LISR</span>
+                        </div>
+                        <div class="term-plain">"Deducir compras caras en partes mes con mes."</div>
+                        <div class="term-desc">Si compras una laptop de $30,000, el SAT no te deja deducir los $30,000 en un solo mes. Te permite deducir el 30% al año ($9,000/año o $750/mes). FISCO Fácil Mx calcula este monto mensual y lo suma a tus deducciones automáticamente.</div>
+                    </div>
+
+                    <div class="glossary-card">
+                        <div class="term-header">
+                            <span class="term-name">PUE vs PPD</span>
+                            <span class="term-badge">Métodos CFDI</span>
+                        </div>
+                        <div class="term-plain">"Contado inmediato vs Crédito en partes."</div>
+                        <div class="term-desc"><strong>PUE (Pago en Una Exhibición):</strong> Te pagaron en el momento o antes del fin de mes. <strong>PPD (Pago en Parcialidades o Diferido):</strong> Te pagarán después. En PPD, el ingreso fiscal solo cuenta cuando emitas o recibas el Complemento de Pago.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: TRADUCTOR DE CASILLAS SAT -->
+        <div class="tab-content" id="tab-casillas">
+            <div class="panel-card">
+                <h2>
+                    <svg class="svg-icon" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                    2. Guía de Referencia de Renglones (Art. 106 LISR)
+                </h2>
+
+                <!-- BRIEF EXPLANATION OF TOOL 2 -->
+                <div class="tool-intro-banner">
+                    <h4 style="color: #ffffff; font-size: 0.95rem; margin-bottom: 6px;">
+                        ¿Qué es y para qué sirve esta herramienta?
+                    </h4>
+                    <p style="font-size: 0.85rem; color: #d1d5db; margin-bottom: 0;">
+                        Compara los conceptos auxiliares calculados en FISCO Fácil Mx frente a la estructura de la LISR para verificar tus cifras con mayor claridad antes de presentar tu declaración directamente en <a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a>.
+                    </p>
+                    <div class="tool-intro-grid">
+                        <div class="tool-intro-item">
+                            <strong>Beneficio Principal</strong>
+                            <span>Cálculo auxiliar estructurado con base en las fórmulas públicas de la LISR y LIVA.</span>
+                        </div>
+                        <div class="tool-intro-item">
+                            <strong>Modo de Uso</strong>
+                            <span>Consulta <a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a> en otra pestaña para validar cada concepto antes de enviar tu declaración.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sat-field-box">
+                    <div class="sat-field-title">
+                        <span>Casilla: "Total de ingresos efectivamente cobrados del periodo"</span>
+                        <span class="sat-field-tag">Renglón 1 ISR</span>
+                    </div>
+                    <p style="font-size: 0.88rem; color: #d1d5db; margin: 0;">
+                        Copia el valor de <strong>Ingresos Totales Acumulados</strong> de FISCO Fácil Mx. Incluye la suma de todas tus facturas PUE cobradas y complementos de pago desde Enero hasta el mes que estás declarando.
+                    </p>
+                </div>
+
+                <div class="sat-field-box">
+                    <div class="sat-field-title">
+                        <span>Casilla: "Total de deducciones autorizadas del periodo"</span>
+                        <span class="sat-field-tag">Renglón 2 ISR</span>
+                    </div>
+                    <p style="font-size: 0.88rem; color: #d1d5db; margin: 0;">
+                        Copia el valor de <strong>Deducciones Autorizadas Acumuladas</strong>. Suma tus compras con CFDI pagadas por transferencia/tarjeta más la cuota mensual de depreciación de tu equipo.
+                    </p>
+                </div>
+
+                <div class="sat-field-box">
+                    <div class="sat-field-title">
+                        <span>Casilla: "Pagos provisionales efectuados con anterioridad"</span>
+                        <span class="sat-field-tag">Renglón 6 ISR</span>
+                    </div>
+                    <p style="font-size: 0.88rem; color: #d1d5db; margin: 0;">
+                        Copia la suma de los pagos de ISR que ya hiciste en los meses previos del mismo año. <em>(Por ejemplo, si estás en Marzo, sumas lo que pagaste en Enero y Febrero).</em>
+                    </p>
+                </div>
+
+                <div class="sat-field-box">
+                    <div class="sat-field-title">
+                        <span>Casilla: "Impuesto retenido de personas morales"</span>
+                        <span class="sat-field-tag">Renglón 7 ISR</span>
+                    </div>
+                    <p style="font-size: 0.88rem; color: #d1d5db; margin: 0;">
+                        Copia el total de <strong>Retenciones 10% ISR</strong> que tus clientes personas morales te retuvieron en sus comprobantes.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: PASO A PASO -->
+        <div class="tab-content" id="tab-pasos">
+            <div class="panel-card">
+                <h2>
+                    <svg class="svg-icon" width="22" height="22" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    3. Flujo Mensual en 4 Minutos (Paso a Paso)
+                </h2>
+
+                <!-- BRIEF EXPLANATION OF TOOL 3 -->
+                <div class="tool-intro-banner">
+                    <h4 style="color: #ffffff; font-size: 0.95rem; margin-bottom: 6px;">
+                        ¿Qué es y para qué sirve esta herramienta?
+                    </h4>
+                    <p style="font-size: 0.85rem; color: #d1d5db; margin-bottom: 0;">
+                        Es tu <strong>guía operativa cronológica</strong>. Te ayuda a organizar tu cálculo auxiliar previo a tu declaración directa en el portal del SAT (<a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a>).
+                    </p>
+                    <div class="tool-intro-grid">
+                        <div class="tool-intro-item">
+                            <strong>Beneficio Principal</strong>
+                            <span>Ahorro de horas de trabajo administrativo; cumples tu obligación en menos de 5 minutos al mes.</span>
+                        </div>
+                        <div class="tool-intro-item">
+                            <strong>Modo de Uso</strong>
+                            <span>Ejecuta los pasos 1, 2, 3 y 4 en orden una vez al mes entre el día 1 y el día de tu vencimiento.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--accent-gradient); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">1</div>
+                    <div>
+                        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 4px;">Arrastra tus XML del mes a FISCO Fácil Mx</h4>
+                        <p style="font-size: 0.88rem;">Descarga del portal del SAT tus facturas emitidas y recibidas del mes. Arrástralas todas juntas al panel. El sistema las leerá en milisegundos en tu dispositivo sin subir nada a internet.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--accent-gradient); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">2</div>
+                    <div>
+                        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 4px;">Revisa tu Cédula Auxiliar de Cálculo</h4>
+                        <p style="font-size: 0.88rem;">Verifica que los ingresos coincidan con lo efectivamente cobrado en tu cuenta bancaria y que tus gastos estén debidamente soportados.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--accent-gradient); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">3</div>
+                    <div>
+                        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 4px;">Ingresa al Portal del SAT y Pega los Datos</h4>
+                        <p style="font-size: 0.88rem;">Entra directamente a <a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a> &gt; Declaraciones &gt; Pagos provisionales. Valida siempre cada cifra directamente en el portal del SAT o con un contador público; FISCO Fácil Mx es únicamente una calculadora auxiliar orientativa.</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px;">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--accent-gradient); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">4</div>
+                    <div>
+                        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 4px;">Presenta y valida directamente en el Portal del SAT</h4>
+                        <p style="font-size: 0.88rem;">Concluye el envío directamente en <a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">sat.gob.mx</a> y realiza el pago por los medios bancarios autorizados antes de tu fecha límite.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: TIPS ANTI-MULTAS & CALCULADORA FECHAS -->
+        <div class="tab-content" id="tab-tips">
+            <div class="panel-card">
+                <h2>
+                    <svg class="svg-icon" width="22" height="22" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    4. Tips Anti-Multas & Calculadora de Días por RFC
+                </h2>
+
+                <!-- BRIEF EXPLANATION OF TOOL 4 -->
+                <div class="tool-intro-banner">
+                    <h4 style="color: #ffffff; font-size: 0.95rem; margin-bottom: 6px;">
+                        ¿Qué es y para qué sirve esta herramienta?
+                    </h4>
+                    <p style="font-size: 0.85rem; color: #d1d5db; margin-bottom: 0;">
+                        Es tu <strong>escudo preventivo fiscal</strong>. Te previene de rechazos de deducciones por pagos en efectivo y calcula tus <strong>días hábiles extra de prórroga</strong> después del día 17 conforme a la regla 2.8.4.1 de la Resolución Miscelánea Fiscal del SAT.
+                    </p>
+                    <div class="tool-intro-grid">
+                        <div class="tool-intro-item">
+                            <strong>Beneficio Principal</strong>
+                            <span>Evitas multas por extemporaneidad, recargos bancarios y rechazo de compras deducibles.</span>
+                        </div>
+                        <div class="tool-intro-item">
+                            <strong>Modo de Uso</strong>
+                            <span>Ingresa tu RFC en la caja inferior para conocer tu fecha límite legal exacta cada mes.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert-box">
+                    <strong>Regla 1: Pagos en Efectivo mayores a $2,000 MXN NO son deducibles.</strong><br>
+                    Si pagas en efectivo una compra de $2,001 o más (Art. 105 LISR), el SAT te la rechaza al 100%. Paga siempre con transferencia, tarjeta de débito o cheque.
+                </div>
+
+                <div class="alert-box" style="background: rgba(245, 158, 11, 0.08); border-left-color: #f59e0b; color: #fef3c7;">
+                    <strong>Regla 2: Gasolina / Combustible CERO efectivo.</strong><br>
+                    Sin importar si cargaste $100 pesos de gasolina, para poder deducirla ante el SAT debe pagarse OBLIGATORIAMENTE con tarjeta o monedero electrónico autorizado.
+                </div>
+
+                <!-- CALCULADORA DE FECHA LIMITE POR RFC -->
+                <div class="rfc-calc-box">
+                    <h3 style="margin-top: 0; color: #ffffff;">Calculadora de Fecha Límite de Declaración (Sexto Dígito RFC)</h3>
+                    <p style="font-size: 0.85rem; color: #d1d5db;">
+                        La fecha base de declaración es el <strong>día 17 de cada mes</strong>. Sin embargo, por regla del SAT (Resolución Miscelánea), tienes <strong>días adicionales de gracia</strong> según el sexto dígito numérico de tu RFC.
+                    </p>
+
+                    <div class="rfc-input-row">
+                        <input type="text" id="rfcInput" placeholder="Ingresa tu RFC (ej. PEHA850412...)" maxlength="13">
+                        <button class="btn-glass" style="background: var(--accent-gradient); border: none;" onclick="calculateDueDate()">
+                            Calcular mi Fecha Límite
+                        </button>
+                    </div>
+
+                    <div class="rfc-result" id="rfcResultBox">
+                        <div style="font-weight: 700; color: #a7f3d0; margin-bottom: 4px;" id="rfcDaysText">Días adicionales otorgados</div>
+                        <div style="font-size: 0.85rem; color: #e5e7eb;" id="rfcDetailText">Estimación orientativa de fecha límite (Art. 12 CFF / Art. 5.1 Decreto).</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACTUALIZACIÓN NORMATIVA 2026-2027 (RÉGIMEN 612) -->
+        <section class="panel-card" aria-labelledby="actualizacion2027ManualTitle" style="margin-top: 28px;">
+            <h2 id="actualizacion2027ManualTitle">Actualización Normativa 2026–2027 (Régimen 612)</h2>
+            <ul style="padding-left: 20px; color: #d1d5db; font-size: 0.88rem; line-height: 1.8;">
+                <li><strong>Tarifa Art. 96 LISR (Anexo 8 RMF 2026–2027, DOF 29/12/2026):</strong> Actualizada por inflación acumulada (+13.21% conforme al Art. 152 LISR; vigente sin cambio para 2027). Al consultar ejercicios 2025 o anteriores, FISCO Fácil Mx aplica automáticamente la tarifa histórica correspondiente.</li>
+                <li><strong>Región Fronteriza Norte y Sur — IVA 8% (Decreto DOF 28/12/2026):</strong> Prorrogado hasta el 31 de diciembre de 2027. La Calculadora Inversa permite alternar entre <strong>IVA General 16%</strong> (retención 2/3 = 10.67%) e <strong>IVA Frontera 8%</strong> (retención 2/3 = 5.33%).</li>
+                <li><strong>PTU Pagada y Pérdidas Fiscales Anteriores (Arts. 106 y 109 LISR):</strong> Disponibles en <em>Lector XML → Ajustes Fiscales Opcionales</em> para disminuir la utilidad fiscal acumulada y reflejarse automáticamente en Resumen, Cédula 612, Progreso Anual, PDF y Excel.</li>
+                <li><strong>Acreditamiento de Saldo a Favor de IVA de Meses Anteriores (Art. 6 LIVA):</strong> Disponible en <em>Ajustes Fiscales Opcionales</em>; se acredita estrictamente hasta cubrir el IVA a cargo del periodo y calcula el remanente acreditable para meses futuros.</li>
+                <li><strong>Actualización por INPC de Activos Fijos (Art. 31 LISR) y Actividades Mixtas de IVA (Art. 5 fracc. V LIVA):</strong> Los pagos provisionales usan cuota lineal histórica (MOI &times; % / 12, criterio conservador); el ajuste por INPC se determina en la Declaración Anual de abril y, si combinas actos gravados y exentos de IVA, la proporción de acreditamiento se captura en el portal del SAT.</li>
+                <li><strong>Recepción Directa desde Otras Apps, Exploradores y USB-C / OTG:</strong> Puedes abrir o compartir archivos <code>.xml</code>, paquetes <code>.zip</code> (incluso de Windows con subcarpetas) o carpetas completas directamente hacia FISCO Fácil Mx desde WhatsApp, Telegram, Correo, Explorador de Archivos, AirDrop/Archivos o memorias USB-C. Todo se analiza 100% en local con detección automática de formato y descarte seguro de PDFs.</li>
+                <li><strong>Calendario CFF y Control 2027 (LIF 2027 / RMF 2027 / UMA):</strong> Incluye los días inhábiles oficiales del Art. 12 CFF (incluyendo 5 de mayo), tasa de recargos por mora vigente (<strong>2.07% mensual, Art. 11 LIF 2027</strong> y Art. 21 CFF), deducciones personales Art. 151 LISR topadas al menor entre 15% de ingresos o 5 UMAs anuales (UMA $117.31/día al 31/01/2027; actualización INEGI 01/02/2027), soporte de materialidad (Art. 29-A CFF) y uso de e.firma para devolución anual automática superior a $10,000 MXN.</li>
+            </ul>
+        </section>
+
+        <!-- FUENTES OFICIALES DE INFORMACIÓN GUBERNAMENTAL (.GOB.MX) -->
+        <section class="panel-card" aria-labelledby="fuentesOficialesManualTitle" style="margin-top: 28px;">
+            <h2 id="fuentesOficialesManualTitle">Fuentes Oficiales de Información Gubernamental (.gob.mx)</h2>
+            <p style="font-size: 0.88rem; color: #d1d5db; margin-bottom: 14px;">
+                FISCO Fácil Mx es una aplicación privada e independiente. Toda la referencia normativa utilizada en los cálculos auxiliares proviene exclusivamente de documentos públicos del Gobierno de México consultables en los siguientes enlaces oficiales:
+            </p>
+            <ul style="padding-left: 20px; color: #d1d5db; font-size: 0.88rem; line-height: 1.8;">
+                <li><a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Portal Oficial del SAT</a> — https://www.sat.gob.mx/portal/public/home</li>
+                <li><a href="https://www.gob.mx/sat" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">SAT en gob.mx</a> — https://www.gob.mx/sat</li>
+                <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Ley del Impuesto sobre la Renta (LISR)</a> — Arts. 31–38, 96, 100–110, 151 y 152</li>
+                <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Ley del Impuesto al Valor Agregado (LIVA)</a> — Arts. 1, 1-A, 1-B, 4, 5, 5-D y 6</li>
+                <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Código Fiscal de la Federación (CFF)</a> — Arts. 6, 12, 20, 27, 29 y 29-A</li>
+                <li><a href="https://www.diputados.gob.mx/LeyesBiblio/index.htm" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Compendio de Leyes Federales Vigentes (H. Cámara de Diputados)</a> — https://www.diputados.gob.mx/LeyesBiblio/index.htm</li>
+                <li><a href="https://dof.gob.mx/" target="_blank" rel="noopener noreferrer" style="color: #7dd3fc; text-decoration: underline;">Diario Oficial de la Federación (DOF)</a> — RMF y decretos vigentes (https://dof.gob.mx/)</li>
+            </ul>
+        </section>
+
+        <footer style="text-align: center; font-size: 0.82rem; color: #9ca3af; margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.10);">
+            <p>&copy; 2027 FISCO Fácil Mx. Herramienta privada e independiente; no representa ni está afiliada al SAT, SHCP ni a ninguna entidad gubernamental.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const THEMES = [
+            { id: "emerald", name: "Obsidian Emerald", label: "Esmeralda", color: "#10B981" },
+            { id: "rose", name: "Velvet Rose", label: "Rosa Glamour", color: "#F43F5E" },
+            { id: "violet", name: "Cyber Violet", label: "Púrpura Neón", color: "#A855F7" },
+            { id: "sapphire", name: "Midnight Sapphire", label: "Zafiro Azul", color: "#38BDF8" }
+        ];
+
+        let currentThemeIndex = 0;
+
+        function cycleTheme() {
+            currentThemeIndex = (currentThemeIndex + 1) % THEMES.length;
+            const theme = THEMES[currentThemeIndex];
+            document.documentElement.setAttribute('data-theme', theme.id);
+            const label = document.getElementById('themeNameLabel');
+            if (label) label.textContent = theme.label;
+            const disc = document.getElementById('themeDisc');
+            if (disc) disc.style.background = theme.color;
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            
+            document.getElementById(tabId).classList.add('active');
+            const targetBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick').includes(tabId));
+            if (targetBtn) targetBtn.classList.add('active');
+        }
+
+        // BUSCADOR EN TIEMPO REAL
+        document.getElementById('helpSearch').addEventListener('input', function(e) {
+            const term = e.target.value.toLowerCase().trim();
+            const allElements = document.querySelectorAll('.glossary-card, .sat-field-box, .alert-box');
+            allElements.forEach(el => {
+                if (!term) {
+                    el.style.display = '';
+                    return;
+                }
+                const text = el.textContent.toLowerCase();
+                el.style.display = text.includes(term) ? '' : 'none';
+            });
+        });
+
+        // CALCULADORA DE DÍAS POR SEXTO DÍGITO NUMÉRICO DEL RFC (ART. 5.1 DECRETO / ART. 12 CFF)
+        function calculateDueDate() {
+            const rfc = document.getElementById('rfcInput').value.replace(/[\s-]+/g, '').trim().toUpperCase();
+            const resultBox = document.getElementById('rfcResultBox');
+            const title = document.getElementById('rfcDaysText');
+            const desc = document.getElementById('rfcDetailText');
+
+            const m = rfc.match(/^[A-ZÑ&]{3,4}(\d{6})([A-Z0-9]{0,3})$/);
+            if (!m) {
+                title.textContent = 'Formato de RFC incompleto o inválido';
+                desc.textContent = 'Ingresa tu RFC de 12 o 13 caracteres (ej. PEHA850412AB3) para detectar el 6.º dígito numérico (último dígito de la fecha AAMMDD).';
+                resultBox.style.display = 'block';
+                return;
+            }
+
+            const dateDigits = m[1];
+            const month = parseInt(dateDigits.slice(2, 4), 10);
+            const day = parseInt(dateDigits.slice(4, 6), 10);
+            if (month < 1 || month > 12 || day < 1 || day > 31) {
+                title.textContent = 'Fecha AAMMDD inválida en el RFC';
+                desc.textContent = 'Verifica que el mes (01–12) y el día (01–31) dentro de tu RFC sean válidos.';
+                resultBox.style.display = 'block';
+                return;
+            }
+
+            // Sexto dígito numérico real del bloque AAMMDD (Art. 5.1 Decreto de Beneficios Fiscales)
+            const sixthDigit = parseInt(dateDigits.charAt(5), 10);
+            let extraDays = 5;
+            if (sixthDigit === 1 || sixthDigit === 2) extraDays = 1;
+            else if (sixthDigit === 3 || sixthDigit === 4) extraDays = 2;
+            else if (sixthDigit === 5 || sixthDigit === 6) extraDays = 3;
+            else if (sixthDigit === 7 || sixthDigit === 8) extraDays = 4;
+
+            title.textContent = `Tienes +${extraDays} día(s) hábil(es) extra por tu RFC (6.º dígito: ${sixthDigit})`;
+            desc.innerHTML = `Conforme al Art. 5.1 del Decreto de Beneficios Fiscales y Art. 12 CFF, tu plazo referencial es el <strong>día 17 + ${extraDays} día(s) hábil(es)</strong> del mes siguiente (excluyendo sábados, domingos y días inhábiles oficiales).`;
+            resultBox.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

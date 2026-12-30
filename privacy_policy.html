@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso de Privacidad Integral | FISCO Fácil Mx</title>
+    <meta name="description" content="Política de privacidad Zero-Knowledge de FISCO Fácil Mx: procesamiento 100% local en el dispositivo, sin servidores externos, sin rastreo y conforme a la LFPDPPP.">
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <div class="container">
+        <header class="site-header">
+            <div class="brand-row">
+                <a href="index.html" class="brand-link">
+                    <img src="icons/icon-192.png" alt="Logotipo de FISCO Fácil Mx" class="brand-logo" width="56" height="56">
+                    <div>
+                        <span style="display:block;font-size:1.25rem;font-weight:800;color:#fff;">FISCO Fácil <span class="brand-accent">Mx</span></span>
+                        <span style="display:block;font-size:0.84rem;color:#cbd5e1;">Aviso de Privacidad Integral</span>
+                    </div>
+                </a>
+                <nav class="top-nav" aria-label="Navegación de documentación legal">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="privacy_policy.html" class="nav-link" aria-current="page">Privacidad</a>
+                    <a href="terms_of_service.html" class="nav-link">Términos</a>
+                    <a href="fuentes_oficiales.html" class="nav-link">Fuentes .gob.mx</a>
+                    <a href="data_deletion.html" class="nav-link">Eliminación</a>
+                </nav>
+            </div>
+            <h1>Aviso de Privacidad Integral</h1>
+            <p class="subtitle">Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) vigente en México.</p>
+        </header>
+
+        <main id="contenido">
+            <aside class="disclaimer-banner" aria-label="Deslinde expreso de no afiliación gubernamental">
+                <strong>AVISO EXPRESO DE NO REPRESENTACIÓN GUBERNAMENTAL:</strong>
+                <p>FISCO Fácil Mx es una herramienta de software privado e independiente de cálculo matemático y organización fiscal. <strong>NO es una entidad del Gobierno de México, NO forma parte del SAT ni de la SHCP, y NO representa ni actúa en nombre de ninguna autoridad gubernamental municipal, estatal o federal.</strong></p>
+            </aside>
+
+            <article class="panel">
+                <h2>1. Arquitectura Zero-Knowledge y Cero Recolección</h2>
+                <div class="highlight-box">
+                    <strong>PROCESAMIENTO 100% LOCAL EN TU DISPOSITIVO:</strong> La lectura, análisis y cálculo de comprobantes fiscales digitales (archivos XML CFDI 4.0 / 3.3, paquetes .ZIP y carpetas) se ejecutan exclusivamente en la memoria local de tu dispositivo. <strong>Ningún archivo XML, RFC, folio fiscal UUID, ingreso, deducción, contraseña fiscal o dato financiero se transmite, recopila, almacena ni respalda en servidores externos de FISCO Fácil Mx.</strong>
+                </div>
+
+                <h2>2. Consentimiento Previo Informado en Primer Arranque</h2>
+                <p>Antes de iniciar el uso de la aplicación o inicializar en segundo plano cualquier módulo de compras integradas de la tienda de tu dispositivo, FISCO Fácil Mx presenta un <strong>aviso claro de privacidad local y deslinde gubernamental</strong> con acceso directo a este Aviso de Privacidad Integral y a los Términos y Condiciones. Ningún servicio de facturación de la tienda se inicializa automáticamente hasta que el usuario otorga su consentimiento expreso e informado.</p>
+                <p>Puedes revisar en cualquier momento los documentos legales desde la aplicación y <strong>revocar tu consentimiento</strong> ejecutando el <em>Restablecimiento de Fábrica / Borrar Todo</em> dentro de la app o desinstalándola de tu dispositivo.</p>
+
+                <h2>3. Permisos del Dispositivo, Recepción desde Otras Apps y USB-C / OTG</h2>
+                <ul>
+                    <li><strong>Sin cámara, micrófono ni geolocalización:</strong> La aplicación no solicita permisos de cámara, audio ni ubicación GPS.</li>
+                    <li><strong>Sin acceso a contactos, llamadas ni red local:</strong> No lee tu agenda telefónica, no solicita acceso a registros de llamadas ni escanea dispositivos en tu red local.</li>
+                    <li><strong>Acceso estricto a los archivos que tú eliges o compartes (sin acceso global al almacenamiento):</strong> No solicitamos permisos globales como <code>MANAGE_EXTERNAL_STORAGE</code>. Al utilizar el selector del sistema (SAF en Android/HarmonyOS o <em>Archivos</em> / <code>UIDocumentPicker</code> en iOS/iPadOS), al conectar una memoria <strong>USB-C / OTG</strong> o al utilizar <em>"Abrir con..."</em> / <em>"Compartir con FISCO Fácil Mx"</em> desde otras apps (correo electrónico, mensajería o exploradores de archivos), la app lee únicamente los comprobantes <code>.xml</code> o paquetes <code>.zip</code> entregados expresamente por ti, en memoria temporal local, descartando automáticamente archivos ajenos (imágenes, videos, PDFs).</li>
+                    <li><strong>Archivos exportados en caché temporal:</strong> Cuando exportas voluntariamente un reporte Excel (<code>.xlsx</code>/<code>.csv</code>) o PDF para compartirlo, el archivo temporal se genera en la caché privada de la app y se purga automáticamente tras 24 horas.</li>
+                    <li><strong>Sin publicidad ni analítica invasiva:</strong> No integra SDKs publicitarios, cookies de seguimiento comercial, perfilamiento de comportamiento ni telemetría de terceros.</li>
+                    <li><strong>Sin venta ni transferencia de datos:</strong> Al no almacenar datos fiscales en servidores remotos, es técnicamente imposible venderlos, cederlos o compartirlos con terceros.</li>
+                </ul>
+
+                <h2>4. Compras Integradas, Suscripciones e Inventario de SDKs</h2>
+                <p>FISCO Fácil Mx no integra SDKs de terceros para analítica ni publicidad. Únicamente utiliza el sistema oficial de compras integradas (IAP) provisto por la tienda oficial donde descargaste la aplicación (<strong>Apple App Store / StoreKit</strong>, <strong>Google Play Billing</strong> o <strong>Huawei AppGallery / HMS Core IAP</strong>), exclusivamente para mostrar precios localizados, procesar suscripciones PRO opcionales y restaurar compras previas tras el consentimiento del usuario. FISCO Fácil Mx jamás solicita, procesa ni almacena números de tarjeta, cuentas bancarias ni credenciales de pago.</p>
+
+                <h2>5. Fuentes Oficiales de Información Gubernamental (.gob.mx) y Marco 2027</h2>
+                <p>Todas las referencias normativas empleadas en los cálculos auxiliares —incluyendo la <strong>Tarifa Art. 96 LISR (Anexo 8 RMF 2026–2027, DOF 29/12/2026)</strong>, la prórroga del estímulo de <strong>IVA 8% en Regiones Fronterizas Norte y Sur al 31/12/2027 (DOF 28/12/2026)</strong>, la tasa de recargos por mora <strong>2.07% mensual (Art. 11 LIF 2027)</strong>, el acreditamiento de saldo a favor de IVA de periodos anteriores (Art. 6 LIVA) y la referencia de UMA vigente (Art. 151 LISR)— proceden exclusivamente de fuentes públicas oficiales del Gobierno de México:</p>
+                <ul>
+                    <li><a href="https://www.sat.gob.mx/portal/public/home" target="_blank" rel="noopener noreferrer">Portal Oficial del SAT</a> — https://www.sat.gob.mx/portal/public/home</li>
+                    <li><a href="https://www.gob.mx/sat" target="_blank" rel="noopener noreferrer">SAT en gob.mx</a> — https://www.gob.mx/sat</li>
+                    <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" target="_blank" rel="noopener noreferrer">Ley del Impuesto sobre la Renta (LISR)</a> — Arts. 31–38, 96, 100–110, 151 y 152</li>
+                    <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf" target="_blank" rel="noopener noreferrer">Ley del Impuesto al Valor Agregado (LIVA)</a> — Arts. 1, 1-A, 1-B, 4, 5, 5-D y 6</li>
+                    <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf" target="_blank" rel="noopener noreferrer">Código Fiscal de la Federación (CFF)</a> — Arts. 6, 12, 20, 27, 29 y 29-A</li>
+                    <li><a href="https://www.diputados.gob.mx/LeyesBiblio/index.htm" target="_blank" rel="noopener noreferrer">Leyes Federales Vigentes (H. Cámara de Diputados)</a></li>
+                    <li><a href="https://dof.gob.mx/" target="_blank" rel="noopener noreferrer">Diario Oficial de la Federación (DOF)</a> — RMF 2027, LIF 2027 y decretos vigentes</li>
+                </ul>
+
+                <h2>6. Exclusión de Responsabilidad y Autodeterminación</h2>
+                <p>De conformidad con el Artículo 31, fracción IV de la Constitución Política de los Estados Unidos Mexicanos y el Artículo 6 del Código Fiscal de la Federación, la autodeterminación de impuestos y la presentación oportuna de declaraciones corresponden exclusivamente al contribuyente. FISCO Fácil Mx se suministra "tal cual" con fines orientativos y no sustituye asesoría contable ni fiscal profesional.</p>
+
+                <h2>7. Eliminación de Datos, Derechos ARCO y Autoridad Garante</h2>
+                <p>Conforme a la LFPDPPP vigente —cuya autoridad federal competente es la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>—, el usuario tiene derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO). Como no existen cuentas ni servidores externos, puedes borrar toda tu información local y revocar tu consentimiento en cualquier momento siguiendo nuestra <a href="data_deletion.html">Política de Eliminación de Datos</a>.</p>
+
+                <h2>8. Público Exclusivo: Mayores de 18 Años</h2>
+                <p>FISCO Fácil Mx está dirigida exclusivamente a <strong>personas físicas mayores de 18 años</strong> con plena capacidad legal para tributar en México. No está diseñada ni dirigida a menores de edad y no recopila conscientemente información de menores.</p>
+
+                <h2>9. Contacto de Privacidad y Jurisdicción</h2>
+                <div class="info-box">
+                    <strong>Canal oficial de privacidad y soporte:</strong><br>
+                    Correo electrónico: <a href="mailto:fiscofacilmx@outlook.com">fiscofacilmx@outlook.com</a>
+                </div>
+                <p>Para cualquier controversia relacionada con este aviso, las partes se someten a las leyes federales de los Estados Unidos Mexicanos y a los tribunales competentes de la Ciudad de México.</p>
+                <p style="font-size:0.86rem;color:#cbd5e1;margin-top:20px;">Última actualización: Diciembre 2026 / Vigencia 2027 (URL oficial aplicable a Apple App Store, Google Play y Huawei AppGallery).</p>
+            </article>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2027 FISCO Fácil Mx. Todos los derechos reservados. Plataforma privada e independiente.</p>
+            <p><a href="index.html">Inicio</a> · <a href="terms_of_service.html">Términos</a> · <a href="fuentes_oficiales.html">Fuentes .gob.mx</a></p>
+        </footer>
+    </div>
+</body>
+</html>
